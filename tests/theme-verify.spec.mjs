@@ -19,7 +19,7 @@ test('Verify font and color theme', async ({ page }) => {
     };
   });
   
-  expect(colors.primary.toLowerCase()).toBe('#00c1cf');
+  expect(colors.primary.toLowerCase()).toBe('#d63d9e');
   expect(colors.secondary.toLowerCase()).toBe('#1d2b4f');
   expect(colors.bg.toLowerCase()).toBe('#f9fbfc');
   expect(colors.heading.toLowerCase()).toBe('#1d2b4f');

@@ -2,6 +2,14 @@
  * CyberSonic Solutions - Main JS
  */
 
+// Immediate theme application to prevent FOUC
+(function() {
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme === 'dark') {
+        document.body.classList.add('dark-theme');
+    }
+})();
+
 document.addEventListener('DOMContentLoaded', () => {
     initApp();
 });
@@ -36,12 +44,35 @@ async function initApp() {
         renderBlogPage(rootPath);
     } else if (page === 'blog-detail.html') {
         renderBlogDetail(rootPath);
+    } else if (page === 'contact.html') {
+        renderContactPage(rootPath);
     }
 
     // Common UI
+    setupThemeToggle();
     setupMobileMenu();
     setupContactForm();
     setupDropdownLinks(rootPath);
+}
+
+function setupThemeToggle() {
+    const toggle = document.createElement('button');
+    toggle.className = 'theme-toggle';
+    toggle.id = 'theme-toggle';
+    toggle.setAttribute('aria-label', 'Toggle Dark Mode');
+    
+    // Set initial icon
+    const isDark = document.body.classList.contains('dark-theme');
+    toggle.innerHTML = isDark ? '<span>☀️</span>' : '<span>🌙</span>';
+    
+    document.body.appendChild(toggle);
+
+    toggle.addEventListener('click', () => {
+        document.body.classList.toggle('dark-theme');
+        const isDarkNow = document.body.classList.contains('dark-theme');
+        localStorage.setItem('theme', isDarkNow ? 'dark' : 'light');
+        toggle.innerHTML = isDarkNow ? '<span>☀️</span>' : '<span>🌙</span>';
+    });
 }
 
 async function fetchData(rootPath = './') {
@@ -322,4 +353,17 @@ async function renderBlogDetail(rootPath) {
     } else if (contentDiv) {
         contentDiv.innerHTML = "<h2>Article not found</h2>";
     }
+}
+
+async function renderContactPage(rootPath) {
+    const data = await fetchData(rootPath);
+    if (!data || !data.company) return;
+
+    const emailEl = document.querySelector('#contact-email');
+    const phoneEl = document.querySelector('#contact-phone');
+    const addressEl = document.querySelector('#contact-address');
+
+    if (emailEl) emailEl.innerText = data.company.email;
+    if (phoneEl) phoneEl.innerText = data.company.phone;
+    if (addressEl) addressEl.innerText = data.company.address;
 }
