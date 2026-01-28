@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cybersonicsolutions.com/sitemap.xml
