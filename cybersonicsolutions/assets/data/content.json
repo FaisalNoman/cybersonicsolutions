@@ -1,0 +1,138 @@
+{
+  "company": {
+    "name": "CyberSonic Solutions",
+    "tagline": "Your end-to-end digital innovation & software solutions partner.",
+    "email": "info@cybersonicsol.com",
+    "phone": "+61 (450) 151-1233",
+    "address": "46 Riverbrae Avenue, Riverstone, NSW 2765, Australia",
+    "socials": {
+      "linkedin": "#",
+      "twitter": "#",
+      "github": "#"
+    }
+  },
+  "services": [
+    {
+      "id": "custom-software",
+      "title": "Custom Software Development",
+      "icon": "code",
+      "description": "Tailor-made software solutions designed to solve your unique business challenges.",
+      "link": "services/custom-software.html"
+    },
+    {
+      "id": "odoo-erp",
+      "title": "Odoo ERP Services",
+      "icon": "settings",
+      "description": "Streamline your business operations with our expert Odoo implementation and customization.",
+      "link": "services/odoo-erp.html"
+    },
+    {
+      "id": "web-ui-ux",
+      "title": "Web & UI/UX Design",
+      "icon": "layout",
+      "description": "Stunning, user-centric designs that convert visitors into loyal customers.",
+      "link": "services/web-ui-ux.html"
+    },
+    {
+      "id": "mobile-apps",
+      "title": "Mobile App Development",
+      "icon": "smartphone",
+      "description": "High-performance iOS and Android apps that engage users on the go.",
+      "link": "services/mobile-apps.html"
+    },
+    {
+      "id": "cloud-devops",
+      "title": "Cloud & DevOps",
+      "icon": "cloud",
+      "description": "Scalable cloud infrastructure and automated workflows for peak efficiency.",
+      "link": "services/cloud-devops.html"
+    },
+    {
+      "id": "digital-marketing",
+      "title": "Digital Marketing & Growth",
+      "icon": "trending-up",
+      "description": "Data-driven strategies to amplify your brand and accelerate growth.",
+      "link": "services/digital-marketing.html"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "John Doe",
+      "role": "CEO, TechInnovate",
+      "quote": "CyberSonic Solutions transformed our legacy systems into a modern, efficient powerhouse."
+    },
+    {
+      "name": "Jane Smith",
+      "role": "Marketing Director, GlobalReach",
+      "quote": "The UI/UX design they delivered exceeded our expectations and significantly boosted conversion."
+    },
+    {
+      "name": "Michael Brown",
+      "role": "CTO, FintechFlow",
+      "quote": "Their cloud infrastructure expertise allowed us to scale without any downtime during peak traffic."
+    }
+  ],
+  "caseStudies": [
+    {
+      "id": "ecommerce-platform",
+      "title": "Global Retail E-commerce",
+      "category": "Web Development",
+      "description": "A high-performance e-commerce platform built with scalability in mind.",
+      "image": "https://images.unsplash.com/photo-1557821552-17105176677c?auto=format&fit=crop&w=800&q=80",
+      "link": "#"
+    },
+    {
+      "id": "fintech-app",
+      "title": "SecurePay FinTech App",
+      "category": "Mobile App",
+      "description": "A secure, user-friendly mobile application for digital payments.",
+      "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+      "link": "#"
+    },
+    {
+      "id": "logistream-erp",
+      "title": "LogiStream ERP",
+      "category": "Odoo ERP",
+      "description": "Streamlined logistics operations with a custom Odoo implementation.",
+      "image": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80",
+      "link": "#"
+    },
+    {
+      "id": "healthtrack-ai",
+      "title": "HealthTrack AI",
+      "category": "Custom Software",
+      "description": "AI-powered patient monitoring system for healthcare providers.",
+      "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80",
+      "link": "#"
+    }
+  ],
+  "blogPosts": [
+    {
+      "id": 1,
+      "title": "The Future of AI in Software Development",
+      "excerpt": "Discover how AI is reshaping the way we build and maintain software...",
+      "date": "2024-01-20",
+      "author": "Tech Team",
+      "category": "Technology",
+      "content": "Artificial Intelligence is no longer just a buzzword; it's a fundamental shift in how we approach software engineering. From copilot tools to automated testing, AI is increasing developer productivity and enabling more complex system designs. At CyberSonic Solutions, we integrate AI-driven workflows to ensure our clients get the most robust and forward-looking solutions possible."
+    },
+    {
+      "id": 2,
+      "title": "Why Odoo is the Best ERP for SMEs",
+      "excerpt": "A deep dive into why Odoo stands out among other ERP solutions for small businesses...",
+      "date": "2024-01-15",
+      "author": "ERP Experts",
+      "category": "ERP",
+      "content": "Small and medium enterprises often struggle with fragmented systems. Odoo offers a unified suite of business applications that cover everything from CRM and Sales to Inventory and Accounting. Its modular nature means you only pay for what you need, and its open-source foundation allows for deep customization to fit your specific business processes."
+    },
+    {
+      "id": 3,
+      "title": "Mastering UI/UX for Conversion",
+      "excerpt": "How small design changes can lead to massive improvements in user engagement...",
+      "date": "2024-01-10",
+      "author": "Design Studio",
+      "category": "Design",
+      "content": "Design is not just about aesthetics; it's about how things work. Conversion-centered design focuses on guiding the user toward a specific action through visual hierarchy, clear CTAs, and reducing friction in the user journey. We explore the psychology behind color choices and layout structures that keep users engaged."
+    }
+  ]
+}

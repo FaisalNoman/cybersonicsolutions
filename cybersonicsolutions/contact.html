@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | CyberSonic Solutions</title>
+    <meta name="description" content="Get in touch with CyberSonic Solutions. Book a free consultation or request a proposal for your next project.">
+    <!-- Open Graph -->
+    <meta property="og:title" content="Contact Us | CyberSonic Solutions">
+    <meta property="og:description" content="Ready to start your project? We're here to help.">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <section class="page-header hero" style="padding-top: 180px; padding-bottom: 80px;">
+        <div class="container">
+            <h1 style="font-size: 52px;">Get in Touch</h1>
+            <p style="max-width: 700px; margin: 0 auto;">Ready to start your project or just want to say hi? We're here to help you navigate your digital journey.</p>
+        </div>
+    </section>
+
+    <section class="container py-5" style="padding: 100px 0;">
+        <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); padding: 0; gap: 80px;">
+            <div class="contact-info">
+                <h2 style="text-align: left; margin-bottom: 30px;">Contact Information</h2>
+                <div class="info-item" style="margin-bottom: 25px;">
+                    <h4 style="margin-bottom: 5px;">Email</h4>
+                    <p id="contact-email">info@cybersonicsol.com</p>
+                </div>
+                <div class="info-item" style="margin-bottom: 25px;">
+                    <h4 style="margin-bottom: 5px;">Phone</h4>
+                    <p id="contact-phone">+61 (450) 151-233</p>
+                </div>
+                <div class="info-item" style="margin-bottom: 25px;">
+                    <h4 style="margin-bottom: 5px;">Office</h4>
+                    <p id="contact-address">46 Riverbrae Avenue, Riverstone, NSW 2765, Australia</p>
+                </div>
+
+                <div class="calendly-placeholder card" style="margin-top: 40px; text-align: center; border: none;">
+                    <h3 style="font-size: 20px;">Book a Meeting</h3>
+                    <p style="font-size: 14px;">Prefer a direct call? Schedule a 15-min discovery session with our experts.</p>
+                    <div style="border: 2px dashed var(--mfn-border); padding: 30px; margin-top: 20px; border-radius: 8px;">
+                        <a href="#" style="color: var(--mfn-primary); font-weight: 600;">Open Calendar →</a>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form-wrapper">
+                <form id="contact-form" class="card" style="border: none; box-shadow: var(--mfn-shadow); padding: 50px;">
+                    <h2 style="text-align: left; margin-bottom: 30px;">Send a Message</h2>
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Interested Service</label>
+                        <select id="service" name="service">
+                            <option value="custom-software">Custom Software Development</option>
+                            <option value="odoo-erp">Odoo ERP Services</option>
+                            <option value="web-ui-ux">Web & UI/UX Design</option>
+                            <option value="mobile-apps">Mobile App Development</option>
+                            <option value="cloud-devops">Cloud & DevOps</option>
+                            <option value="digital-marketing">Digital Marketing & Growth</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
