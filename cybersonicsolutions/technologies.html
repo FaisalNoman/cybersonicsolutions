@@ -1,84 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Technologies | CyberSonic Solutions</title>
-    <meta name="description" content="Our technology stack: React, Node.js, Python, AWS, Odoo, and more. We use the best tools for the job.">
-    <!-- Open Graph -->
-    <meta property="og:title" content="Our Tech Stack | CyberSonic Solutions">
-    <meta property="og:description" content="Reliable and modern technologies for your digital future.">
-    <meta property="og:type" content="website">
-    <link rel="stylesheet" href="assets/css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Technologies | CyberSonic Solutions</title>
+  <meta name="description" content="Our technology stack: React, Node.js, Python, AWS, Odoo, and more. We use the best tools for the job.">
+  <meta property="og:title" content="Our Tech Stack | CyberSonic Solutions">
+  <meta property="og:description" content="Reliable and modern technologies for your digital future.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
-    <section class="page-header hero" style="padding-top: 180px; padding-bottom: 80px;">
-        <div class="container">
-            <h1 style="font-size: 52px;">Our Tech Stack</h1>
-            <p style="max-width: 700px; margin: 0 auto;">We use the latest and most reliable technologies to build your digital future. Our stack is chosen for scalability, performance, and maintainability.</p>
-        </div>
-    </section>
 
-    <section class="container py-5" style="padding: 100px 0;">
-        <div class="grid" style="padding: 0; row-gap: 60px;">
-            <div class="tech-category">
-                <h2 style="text-align: left; margin-bottom: 25px;">Frontend</h2>
-                <div class="card">
-                    <ul style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
-                        <li><span style="color: var(--mfn-primary);">●</span> React / Vue / Angular</li>
-                        <li><span style="color: var(--mfn-primary);">●</span> TypeScript</li>
-                        <li><span style="color: var(--mfn-primary);">●</span> Tailwind CSS</li>
-                        <li><span style="color: var(--mfn-primary);">●</span> Next.js</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="tech-category">
-                <h2 style="text-align: left; margin-bottom: 25px;">Backend</h2>
-                <div class="card">
-                    <ul style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
-                        <li><span style="color: var(--mfn-primary);">●</span> Node.js / Express</li>
-                        <li><span style="color: var(--mfn-primary);">●</span> Python / Django</li>
-                        <li><span style="color: var(--mfn-primary);">●</span> Go / Rust</li>
-                        <li><span style="color: var(--mfn-primary);">●</span> PostgreSQL / MongoDB</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="tech-category">
-                <h2 style="text-align: left; margin-bottom: 25px;">Mobile</h2>
-                <div class="card">
-                    <ul style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
-                        <li><span style="color: var(--mfn-primary);">●</span> React Native</li>
-                        <li><span style="color: var(--mfn-primary);">●</span> Flutter</li>
-                        <li><span style="color: var(--mfn-primary);">●</span> Swift (iOS)</li>
-                        <li><span style="color: var(--mfn-primary);">●</span> Kotlin (Android)</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="tech-category">
-                <h2 style="text-align: left; margin-bottom: 25px;">Cloud & DevOps</h2>
-                <div class="card">
-                    <ul style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
-                        <li><span style="color: var(--mfn-primary);">●</span> AWS / Azure / GCP</li>
-                        <li><span style="color: var(--mfn-primary);">●</span> Docker / Kubernetes</li>
-                        <li><span style="color: var(--mfn-primary);">●</span> Terraform</li>
-                        <li><span style="color: var(--mfn-primary);">●</span> GitHub Actions</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="tech-category">
-                <h2 style="text-align: left; margin-bottom: 25px;">ERP Stack</h2>
-                <div class="card">
-                    <ul style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
-                        <li><span style="color: var(--mfn-primary);">●</span> Odoo (Python)</li>
-                        <li><span style="color: var(--mfn-primary);">●</span> PostgreSQL</li>
-                        <li><span style="color: var(--mfn-primary);">●</span> XML / QWeb</li>
-                        <li><span style="color: var(--mfn-primary);">●</span> Owl Framework</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
+  <!-- Page Hero -->
+  <section class="page-hero" style="text-align:center;">
+    <div class="page-hero-gradient"></div>
+    <div class="container">
+      <div style="position:relative;z-index:1;">
+        <span class="section-label">Stack</span>
+        <h1 style="font-family:'sohne-var',sans-serif;font-size:clamp(36px,5vw,64px);font-weight:700;letter-spacing:-2px;margin-bottom:16px;">
+          Our Tech Stack
+        </h1>
+        <p style="font-size:18px;color:var(--text-muted);max-width:600px;margin:0 auto;">
+          Chosen for scalability, performance, and maintainability — the modern tools that power your digital future.
+        </p>
+      </div>
+    </div>
+  </section>
 
-    <script src="assets/js/main.js"></script>
+  <!-- Tech categories -->
+  <section class="section">
+    <div class="container">
+      <div class="grid-3" style="gap:32px;">
+
+        <div class="card card-lg reveal">
+          <div class="feature-icon">⚛️</div>
+          <h3>Frontend</h3>
+          <ul style="margin-top:16px;display:flex;flex-direction:column;gap:10px;">
+            <li class="check-list-item" style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);">
+              <span style="color:var(--accent);font-size:10px;">●</span> React / Vue / Angular
+            </li>
+            <li class="check-list-item" style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);">
+              <span style="color:var(--accent);font-size:10px;">●</span> TypeScript
+            </li>
+            <li class="check-list-item" style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);">
+              <span style="color:var(--accent);font-size:10px;">●</span> Tailwind CSS
+            </li>
+            <li class="check-list-item" style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);">
+              <span style="color:var(--accent);font-size:10px;">●</span> Next.js
+            </li>
+          </ul>
+        </div>
+
+        <div class="card card-lg reveal reveal-delay-1">
+          <div class="feature-icon">🖥️</div>
+          <h3>Backend</h3>
+          <ul style="margin-top:16px;display:flex;flex-direction:column;gap:10px;">
+            <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);"><span style="color:var(--accent);font-size:10px;">●</span> Node.js / Express</li>
+            <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);"><span style="color:var(--accent);font-size:10px;">●</span> Python / Django</li>
+            <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);"><span style="color:var(--accent);font-size:10px;">●</span> Go / Rust</li>
+            <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);"><span style="color:var(--accent);font-size:10px;">●</span> PostgreSQL / MongoDB</li>
+          </ul>
+        </div>
+
+        <div class="card card-lg reveal reveal-delay-2">
+          <div class="feature-icon">📱</div>
+          <h3>Mobile</h3>
+          <ul style="margin-top:16px;display:flex;flex-direction:column;gap:10px;">
+            <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);"><span style="color:var(--accent);font-size:10px;">●</span> React Native</li>
+            <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);"><span style="color:var(--accent);font-size:10px;">●</span> Flutter</li>
+            <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);"><span style="color:var(--accent);font-size:10px;">●</span> Swift (iOS)</li>
+            <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);"><span style="color:var(--accent);font-size:10px;">●</span> Kotlin (Android)</li>
+          </ul>
+        </div>
+
+        <div class="card card-lg reveal reveal-delay-1">
+          <div class="feature-icon">☁️</div>
+          <h3>Cloud &amp; DevOps</h3>
+          <ul style="margin-top:16px;display:flex;flex-direction:column;gap:10px;">
+            <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);"><span style="color:var(--accent);font-size:10px;">●</span> AWS / Azure / GCP</li>
+            <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);"><span style="color:var(--accent);font-size:10px;">●</span> Docker / Kubernetes</li>
+            <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);"><span style="color:var(--accent);font-size:10px;">●</span> Terraform</li>
+            <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);"><span style="color:var(--accent);font-size:10px;">●</span> GitHub Actions</li>
+          </ul>
+        </div>
+
+        <div class="card card-lg reveal reveal-delay-2">
+          <div class="feature-icon">⚙️</div>
+          <h3>ERP Stack</h3>
+          <ul style="margin-top:16px;display:flex;flex-direction:column;gap:10px;">
+            <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);"><span style="color:var(--accent);font-size:10px;">●</span> Odoo (Python)</li>
+            <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);"><span style="color:var(--accent);font-size:10px;">●</span> PostgreSQL</li>
+            <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);"><span style="color:var(--accent);font-size:10px;">●</span> XML / QWeb</li>
+            <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);"><span style="color:var(--accent);font-size:10px;">●</span> Owl Framework</li>
+          </ul>
+        </div>
+
+        <div class="card card-lg reveal reveal-delay-3">
+          <div class="feature-icon">🤖</div>
+          <h3>AI &amp; Analytics</h3>
+          <ul style="margin-top:16px;display:flex;flex-direction:column;gap:10px;">
+            <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);"><span style="color:var(--accent);font-size:10px;">●</span> OpenAI / Anthropic APIs</li>
+            <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);"><span style="color:var(--accent);font-size:10px;">●</span> LangChain</li>
+            <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);"><span style="color:var(--accent);font-size:10px;">●</span> Power BI / Metabase</li>
+            <li style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text-muted);"><span style="color:var(--accent);font-size:10px;">●</span> Elasticsearch</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Let's build with the right tools.</h2>
+      <p>Tell us your requirements and we'll recommend the perfect stack.</p>
+      <div class="cta-banner-btns">
+        <a href="contact.html" class="btn btn-primary btn-lg">Talk to an Expert →</a>
+      </div>
+    </div>
+  </section>
+
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

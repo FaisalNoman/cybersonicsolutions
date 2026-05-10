@@ -1,26 +1,34 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog Detail | CyberSonic Solutions</title>
-    <meta name="description" content="Read our latest insights on technology, ERP, and digital innovation.">
-    <!-- Open Graph -->
-    <meta property="og:title" content="Blog Detail | CyberSonic Solutions">
-    <meta property="og:description" content="Insights and articles from CyberSonic Solutions.">
-    <meta property="og:type" content="article">
-    <link rel="stylesheet" href="assets/css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Detail | CyberSonic Solutions</title>
+  <meta name="description" content="Read our latest insights on technology, ERP, and digital innovation.">
+  <meta property="og:title" content="Blog | CyberSonic Solutions">
+  <meta property="og:description" content="Insights and articles from CyberSonic Solutions.">
+  <meta property="og:type" content="article">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    .blog-article-wrapper {
+      max-width: 720px;
+      margin: 0 auto;
+      padding-top: 140px;
+      padding-bottom: 96px;
+    }
+  </style>
 </head>
 <body>
-    <section class="container py-5" style="padding-top: 150px; padding-bottom: 100px;">
-        <div id="blog-content" class="card" style="max-width: 900px; margin: 0 auto; padding: 60px; border: none; box-shadow: var(--mfn-shadow);">
-            <div class="loading">Loading article...</div>
-        </div>
-        <div class="text-center mt-5" style="margin-top: 50px;">
-            <a href="blog.html" class="btn btn-outline">Back to Blog</a>
-        </div>
-    </section>
 
-    <script src="assets/js/main.js"></script>
+  <div class="container blog-article-wrapper">
+    <div id="blog-content">
+      <p style="color:var(--text-muted);">Loading article…</p>
+    </div>
+    <div style="margin-top:48px;">
+      <a href="blog.html" class="btn btn-ghost">← Back to Blog</a>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

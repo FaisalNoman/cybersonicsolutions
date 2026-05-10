@@ -1,38 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio | CyberSonic Solutions</title>
-    <meta name="description" content="Check out our portfolio of successful projects in e-commerce, fintech, and ERP implementation.">
-    <!-- Open Graph -->
-    <meta property="og:title" content="Our Portfolio | CyberSonic Solutions">
-    <meta property="og:description" content="A showcase of our digital innovations and successful partnerships.">
-    <meta property="og:type" content="website">
-    <link rel="stylesheet" href="assets/css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | CyberSonic Solutions</title>
+  <meta name="description" content="Check out our portfolio of successful projects in e-commerce, fintech, and ERP implementation.">
+  <meta property="og:title" content="Our Portfolio | CyberSonic Solutions">
+  <meta property="og:description" content="A showcase of our digital innovations and successful partnerships.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
-    <section class="page-header hero" style="padding-top: 180px; padding-bottom: 80px;">
-        <div class="container">
-            <h1 style="font-size: 52px;">Our Portfolio</h1>
-            <p style="max-width: 700px; margin: 0 auto;">A showcase of our successful partnerships and digital innovations that have transformed businesses across industries.</p>
-        </div>
-    </section>
 
-    <section class="container py-5" style="padding: 100px 0;">
-        <div class="grid" id="portfolio-grid" style="padding: 0;">
-            <div class="loading">Loading projects...</div>
-        </div>
-    </section>
+  <!-- Page Hero -->
+  <section class="page-hero" style="text-align:center;">
+    <div class="page-hero-gradient"></div>
+    <div class="container">
+      <div style="position:relative;z-index:1;">
+        <span class="section-label">Case studies</span>
+        <h1 style="font-family:'sohne-var',sans-serif;font-size:clamp(36px,5vw,64px);font-weight:700;letter-spacing:-2px;margin-bottom:16px;">
+          Our Portfolio
+        </h1>
+        <p style="font-size:18px;color:var(--text-muted);max-width:600px;margin:0 auto;">
+          A showcase of our successful partnerships and digital innovations that have transformed businesses across industries.
+        </p>
+      </div>
+    </div>
+  </section>
 
-    <section class="cta-banner" style="padding: 100px 0; background: var(--mfn-bg); text-align: center;">
-        <div class="container">
-            <h2>Have a project in mind?</h2>
-            <p style="margin-bottom: 30px;">Let's build something amazing together.</p>
-            <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
-        </div>
-    </section>
+  <!-- Portfolio grid -->
+  <section class="section">
+    <div class="container">
+      <div class="grid-3" id="portfolio-grid">
+        <!-- Rendered via JS -->
+      </div>
+    </div>
+  </section>
 
-    <script src="assets/js/main.js"></script>
+  <!-- CTA -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Have a project in mind?</h2>
+      <p>Let's build something amazing together.</p>
+      <div class="cta-banner-btns">
+        <a href="contact.html" class="btn btn-primary btn-lg">Start a Conversation →</a>
+        <a href="services.html" class="btn btn-ghost btn-lg">Our Services</a>
+      </div>
+    </div>
+  </section>
+
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

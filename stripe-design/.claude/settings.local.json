@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem *)",
+      "Bash(Copy-Item -Path \"E:\\\\Projects\\\\CyberSonicSolutions\\\\stripe-design\\\\fonts\\\\*\" -Destination \"E:\\\\Projects\\\\CyberSonicSolutions\\\\cybersonicsolutions\\\\assets\\\\fonts\\\\stripe\\\\\" -Force -ErrorAction SilentlyContinue; New-Item -ItemType Directory -Force -Path \"E:\\\\Projects\\\\CyberSonicSolutions\\\\cybersonicsolutions\\\\assets\\\\fonts\\\\stripe\" | Out-Null; Copy-Item -Path \"E:\\\\Projects\\\\CyberSonicSolutions\\\\stripe-design\\\\fonts\\\\*\" -Destination \"E:\\\\Projects\\\\CyberSonicSolutions\\\\cybersonicsolutions\\\\assets\\\\fonts\\\\stripe\\\\\" -Force)",
+      "PowerShell(New-Item *)"
+    ]
+  }
+}
