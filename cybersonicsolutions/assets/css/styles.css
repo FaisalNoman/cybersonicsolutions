@@ -1314,6 +1314,32 @@ body.dark-theme .contact-info-card {
   margin: 0 auto 16px;
 }
 
+/* ── Scroll progress bar ─────────────────────────────────────── */
+#scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--accent);
+  transform-origin: left;
+  transform: scaleX(0);
+  z-index: 2000;
+  transition: transform .1s linear;
+}
+
+/* ── Nav scrolled state ──────────────────────────────────────── */
+.sticky-header.is-scrolled {
+  background: rgba(255,255,255,.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 1px 0 var(--border), var(--shadow-raised);
+}
+
+body.dark-theme .sticky-header.is-scrolled {
+  background: rgba(10,37,64,.88);
+}
+
 /* ── Animations ──────────────────────────────────────────────── */
 @keyframes nav-hover-arrow-in {
   from { transform: translateX(-4px); opacity: 0; }
@@ -1363,6 +1389,22 @@ body.dark-theme .contact-info-card {
 .hero-content p              { animation: fade-in-up .5s .2s var(--ease-out) both; }
 .hero-content .hero-btns     { animation: fade-in-up .5s .3s var(--ease-out) both; }
 
+/* Page hero & service hero entrance */
+.page-hero-content .section-label,
+.service-hero .section-label  { animation: fade-in .4s var(--ease-out) both; }
+
+.page-hero-content .badge,
+.service-hero .badge           { animation: fade-in .4s .06s var(--ease-out) both; }
+
+.page-hero-content h1,
+.service-hero h1               { animation: fade-in-up .55s .12s var(--ease-out) both; }
+
+.page-hero-content p,
+.service-hero p                { animation: fade-in-up .55s .22s var(--ease-out) both; }
+
+.page-hero-content > div,
+.service-hero .page-hero-content > div { animation: fade-in-up .5s .32s var(--ease-out) both; }
+
 /* ── Reduced motion ──────────────────────────────────────────── */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
@@ -1370,6 +1412,7 @@ body.dark-theme .contact-info-card {
     transition-duration: 0ms !important;
   }
   .reveal { opacity: 1; transform: none; }
+  #scroll-progress { display: none; }
 }
 
 /* ── Responsive ──────────────────────────────────────────────── */

@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"const d=require\\('./assets/data/content.json'\\); console.log\\('Keys:', Object.keys\\(d\\)\\); console.log\\('Services:', d.services?.length\\); console.log\\('Portfolio:', d.portfolio?.length\\); console.log\\('Blog:', d.blog?.length\\); console.log\\('Testimonials:', d.testimonials?.length\\);\")"
+    ]
+  }
+}

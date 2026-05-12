@@ -24,18 +24,20 @@ async function initApp() {
 
   const page = (window.location.pathname.split('/').pop() || 'index.html');
 
-  if (page === 'index.html' || page === '')      renderHomePage(rootPath);
-  else if (page === 'services.html')             renderServicesPage(rootPath);
-  else if (page === 'portfolio.html')            renderPortfolioPage(rootPath);
-  else if (page === 'blog.html')                 renderBlogPage(rootPath);
-  else if (page === 'blog-detail.html')          renderBlogDetail(rootPath);
-  else if (page === 'contact.html')              renderContactPage(rootPath);
+  if (page === 'index.html' || page === '')      await renderHomePage(rootPath);
+  else if (page === 'services.html')             await renderServicesPage(rootPath);
+  else if (page === 'portfolio.html')            await renderPortfolioPage(rootPath);
+  else if (page === 'blog.html')                 await renderBlogPage(rootPath);
+  else if (page === 'blog-detail.html')          await renderBlogDetail(rootPath);
+  else if (page === 'contact.html')              await renderContactPage(rootPath);
 
   setupThemeToggle();
   setupMobileMenu();
   setupContactForm();
   setupDropdownLinks();
   setupScrollReveal();
+  setupNavScroll();
+  setupScrollProgress();
   setActiveNavLink(rootPath);
 }
 
@@ -234,6 +236,27 @@ function setupScrollReveal() {
   els.forEach(el => observer.observe(el));
 }
 
+/* ── Nav: elevated state on scroll ───────────────────────────── */
+function setupNavScroll() {
+  const header = document.querySelector('.sticky-header');
+  if (!header) return;
+  const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 24);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+}
+
+/* ── Scroll progress bar ──────────────────────────────────────── */
+function setupScrollProgress() {
+  const bar = document.createElement('div');
+  bar.id = 'scroll-progress';
+  document.body.appendChild(bar);
+  window.addEventListener('scroll', () => {
+    const scrolled = document.documentElement.scrollTop;
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.transform = `scaleX(${max > 0 ? scrolled / max : 0})`;
+  }, { passive: true });
+}
+
 /* ── Contact form ─────────────────────────────────────────────── */
 function setupContactForm() {
   const form = document.querySelector('#contact-form');
@@ -408,8 +431,17 @@ async function renderContactPage(rootPath) {
 /* ── Helper: map icon name → emoji / svg ──────────────────────── */
 function serviceIcon(name) {
   const map = {
-    code:    '💻', erp: '⚙️', design: '🎨', mobile: '📱',
-    cloud:   '☁️', marketing: '📈', default: '🔧',
+    code:          '💻',
+    erp:           '⚙️',
+    settings:      '⚙️',
+    design:        '🎨',
+    layout:        '🎨',
+    mobile:        '📱',
+    smartphone:    '📱',
+    cloud:         '☁️',
+    marketing:     '📈',
+    'trending-up': '📈',
+    default:       '🔧',
   };
   return map[name] || map.default;
 }
